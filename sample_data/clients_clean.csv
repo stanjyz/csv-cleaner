@@ -1,0 +1,25 @@
+name,email,city,amount,email_valid
+John Smith,john.smith@gmail.com,New York,1200.50,True
+Mary Johnson,mary.j@yahoo.com,New York,2500.00,True
+James Brown,james.browngmail.com,Los Angeles,1500.75,False
+Patricia Davis,patricia.davis@gmail.com,New York,3200.00,True
+Michael Miller,michael.m@outlook.com,Chicago,750.50,True
+Jennifer Wilson,jennifer.wilson@gmail.com,Los Angeles,4100.00,True
+William Moore,william.moore@yahoo.com,New York,980.00,True
+Linda Taylor,linda.taylor.outlook.com,Houston,2100.25,False
+David Anderson,david.a@gmail.com,Chicago,1750.00,True
+Barbara Thomas,barbara.t@yahoo.com,Los Angeles,640.00,True
+Richard Jackson,richard.j@gmail.com,New York,5200.00,True
+Susan White,susan.white@outlook.com,New York,1320.40,True
+Joseph Harris,joseph.harrisyahoo.com,Phoenix,890.00,False
+Jessica Martin,jessica.m@gmail.com,New York,2050.00,True
+Thomas Thompson,thomas.t@yahoo.com,Los Angeles,3600.00,True
+Sarah Garcia,sarah.garcia@gmail.com,Houston,1450.99,True
+Charles Martinez,charles.m@outlook.com,New York,2700.00,True
+Karen Robinson,karen.r@yahoo.com,New York,1100.00,True
+Christopher Clark,chris.clark@gmail.com,Chicago,3333.33,True
+Nancy Lewis,nancy.lewis@yahoo.com,Los Angeles,820.10,True
+Daniel Walker,daniel.w@gmail.com,New York,4750.00,True
+Lisa Hall,lisa.hall@outlook.com,Phoenix,2200.50,True
+Matthew Allen,matthew.a@yahoo.com,New York,1290.00,True
+Betty Young,betty.young@gmail.com,Los Angeles,3050.75,True
